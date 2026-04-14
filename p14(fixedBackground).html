@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>fixed background image</title>
+<style>
+body {
+    margin: 20px;
+    margin-top: 20px;
+    margin-left: 30px;
+    height: 200vh; /* To enable scrolling */
+    position: relative;
+}
+
+/* Background image with horizontal tilt */
+body::before {
+    content: "";
+    position: fixed;
+    top: 10%;                 /* Halfway down the page */
+    left: 0;
+   width: 50%;              /* Reduced width */
+    height: 50%;            /* Adjust height as needed */
+    background-image: url("coffee.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    transform: scaleX(-1);    /* Tilts (flips) horizontally */
+    z-index: -1;              /* Places behind content */
+}
+</style>
+</head>
+<body>
+
+<h2>Scroll the page</h2>
+<p>The background image stays fixed and is flipped horizontally.</p>
+
+
+</body>
+</html>

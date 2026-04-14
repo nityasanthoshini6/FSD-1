@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Array Object Example</title>
+</head>
+<body>
+    <h2>Array Object</h2>
+    <p id="msg"></p>
+
+    <script>
+        const fruits = ["Apple", "Banana", "Mango"];
+        fruits.push("Orange");
+
+        document.getElementById("msg").innerHTML =
+            "Fruits: " + fruits.join(", ") +
+            "<br>Length: " + fruits.length;
+    </script>
+</body>
+</html>

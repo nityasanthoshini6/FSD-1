@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Object Loop Example</title>
+</head>
+<body>
+
+<script>
+
+let student = {
+    name: "Ravi",
+    age: 20,
+    branch: "CSE"
+};
+
+document.write("<h4>Using for-in loop</h4>");
+
+for (let key in student) {
+    document.write(key + " : " + student[key] + "<br>");
+}
+
+document.write("<br><h4>Using for-of loop</h4>");
+
+let values = Object.values(student);
+
+for (let value of values) {
+    document.write(value + "<br>");
+}
+
+document.write("<br><h4>Using forEach loop</h4>");
+
+values.forEach(function(value){
+    document.write(value + "<br>");
+});
+
+</script>
+
+</body>
+</html>

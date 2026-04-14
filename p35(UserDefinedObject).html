@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Defined Object</title>
+</head>
+<body>
+    <h2>User Defined Object Example</h2>
+    <p id="msg"></p>
+
+    <script>
+        class Student {
+            constructor(name, marks) {
+                this.name = name;
+                this.marks = marks;
+            }
+
+            get details() {
+                return this.name + " scored " + this.marks + " marks";
+            }
+
+            set updateMarks(newMarks) {
+                this.marks = newMarks;
+            }
+
+            show() {
+                return "Student Name: " + this.name + "<br>Marks: " + this.marks;
+            }
+        }
+
+        const s1 = new Student("Nitya", 85);
+        s1.updateMarks = 90;
+
+        document.getElementById("msg").innerHTML =
+            s1.show() + "<br>" + s1.details;
+    </script>
+</body>
+</html>
+

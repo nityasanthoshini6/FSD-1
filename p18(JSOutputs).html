@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Output Methods</title>
+
+<script>
+function showAlert(){
+    alert("This message is displayed using Alert Box");
+}
+
+function showConsole(){
+    console.log("This message is displayed in the Console");
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>JavaScript Output Methods</h2>
+
+<!-- Using innerHTML -->
+<p id="demo"></p>
+<script>
+document.getElementById("demo").innerHTML = "This message is displayed using innerHTML";
+</script>
+
+<!-- Using document.write -->
+<script>
+document.write("This message is displayed using document.write <br><br>");
+</script>
+
+<!-- Using alert -->
+<button onclick="showAlert()">Show Alert Message</button>
+<br><br>
+
+<!-- Using console.log -->
+<button onclick="showConsole()">Show Console Message</button>
+
+</body>
+</html>

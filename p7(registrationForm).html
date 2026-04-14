@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+</head>
+<body>
+
+<h2 align="center">Student Registration Form</h2>
+
+<form action="#" method="POST">
+
+<table align="center" cellpadding="8" cellspacing="0">
+
+    <tr>
+        <td>Full Name</td>
+        <td><input type="text" name="fullname" required></td>
+    </tr>
+
+    <tr>
+        <td>Password</td>
+        <td><input type="password" name="password" required></td>
+    </tr>
+
+    <tr>
+        <td>Mobile Number</td>
+        <td><input type="number" name="mobile" required></td>
+    </tr>
+
+    <tr>
+        <td>Date of Birth</td>
+        <td><input type="date" name="dob"></td>
+    </tr>
+
+    <tr>
+        <td>Gender</td>
+        <td>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </td>
+    </tr>
+
+    <tr>
+        <td>Courses</td>
+        <td>
+            <input type="checkbox" name="course[]" value="C"> C
+            <input type="checkbox" name="course[]" value="Java"> Java
+            <input type="checkbox" name="course[]" value="Python"> Python
+            <input type="checkbox" name="course[]" value="DBMS"> DBMS
+        </td>
+    </tr>
+
+    <tr>
+        <td>Department</td>
+        <td>
+            <select name="department">
+                <option value="">--Select--</option>
+                <option value="CSE">CSE</option>
+                <option value="CIC">CIC</option>
+                <option value="CSM">CSM</option>
+                <option value="AI&DS">AI & DS</option>
+            </select>
+        </td>
+    </tr>
+
+    <tr>
+        <td>Address</td>
+        <td>
+            <textarea name="address" rows="4" cols="30"></textarea>
+        </td>
+    </tr>
+
+    <tr>
+        <td>
+            <input type="submit" value="Submit">
+	</td>
+        <td>
+	    <input type="reset" value="Reset">
+        </td>
+    </tr>
+
+</table>
+</form>
+
+</body>
+</html>
+
+
+ 

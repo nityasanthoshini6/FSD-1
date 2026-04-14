@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Armstrong Number Program</title>
+</head>
+<body>
+
+<h1>Armstrong Number Check</h1>
+
+<script>
+let num = prompt("Enter a number:");
+let temp = num;
+let sum = 0;
+let digit;
+
+while (temp > 0) {
+    digit = temp % 10;
+    sum = sum + digit * digit * digit;
+    temp = Math.floor(temp / 10);
+}
+
+if (sum == num) {
+    document.write(num + " is an Armstrong Number");
+} else {
+    document.write(num + " is not an Armstrong Number");
+}
+</script>
+
+</body>
+</html>

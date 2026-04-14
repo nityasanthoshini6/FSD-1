@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Embedding JavaScript Example</title>
+
+<!-- Internal JavaScript -->
+<script>
+function showInternal() {
+    document.getElementById("internalMsg").innerHTML =
+    "This message is from Internal JavaScript.";
+}
+</script>
+
+<!-- External JavaScript -->
+<script src="external.js"></script>
+
+</head>
+
+<body>
+
+<h1>Embedding JavaScript Example</h1>
+
+<button onclick="showInternal()">Show Internal JS</button>
+<p id="internalMsg"></p>
+
+<br><br>
+
+<button onclick="showExternal()">Show External JS</button>
+<p id="externalMsg"></p>
+
+</body>
+</html>

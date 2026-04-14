@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Types of CSS</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* Selector: h2 | Property: color | Value: blue */
+        h2 {
+            color: blue;
+            text-align: center;
+        }
+
+        /* Selector: .internalBox | Property: background-color | Value: lightgray */
+        .internalBox {
+            background-color: lightgray;
+            padding: 10px;
+        }
+    </style>
+
+    <!-- External CSS Link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body> 
+
+    <h1>Three Types of CSS Styles</h1>
+
+    <!-- Inline CSS --> 
+    <p style="color:red; font-size:20px;">
+        This paragraph uses INLINE CSS
+    </p>
+
+    <h2>This heading uses INTERNAL CSS</h2>
+
+    <div class="internalBox">
+        Styled using internal CSS
+    </div>
+
+    <h3>This heading uses EXTERNAL CSS</h3>
+
+    <button class="btn">External Styled Button</button>
+
+</body>
+</html>
+
+
+
+
+This program demonstrates the three types of CSS: inline, internal, and external.
+Inline CSS is applied directly to an HTML element using the style attribute.
+Internal CSS is defined inside the <style> tag in the <head> section.
+External CSS is written in a separate .css file and linked using the <link> tag.
+Each style uses selectors, properties, and values to apply formatting to HTML elements

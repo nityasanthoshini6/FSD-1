@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bank Denomination</title>
+</head>
+<body>
+
+<h3>Bank Denomination Calculator</h3>
+
+<script>
+
+let amount = parseInt(prompt("Enter the deposited amount"), 10);
+
+let hundred = Math.floor(amount / 100);
+amount = amount % 100;
+
+let fifty = Math.floor(amount / 50);
+amount = amount % 50;
+
+let twenty = Math.floor(amount / 20);
+amount = amount % 20;
+
+let ten = Math.floor(amount / 10);
+amount = amount % 10;
+
+let five = Math.floor(amount / 5);
+amount = amount % 5;
+
+let two = Math.floor(amount / 2);
+amount = amount % 2;
+
+let one = amount;
+
+document.write("<h4>Denominations</h4>");
+
+document.write("100's : " + hundred + "<br>");
+document.write("50's : " + fifty + "<br>");
+document.write("20's : " + twenty + "<br>");
+document.write("10's : " + ten + "<br>");
+document.write("5's : " + five + "<br>");
+document.write("2's : " + two + "<br>");
+document.write("1's : " + one + "<br>");
+
+</script>
+
+</body>
+</html>

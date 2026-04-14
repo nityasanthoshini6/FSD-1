@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>JavaScript Input Methods</title>
+
+<script>
+function showPrompt() {
+    var name = prompt("Enter your name:");
+    document.getElementById("p1").innerHTML = "Name entered using Prompt: " + name;
+}
+
+function showFormInput() {
+    var value = document.getElementById("textbox").value;
+    document.getElementById("p2").innerHTML = "Value entered in Textbox: " + value;0
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>Different Ways of Taking Input</h2>
+
+<!-- Using prompt() -->
+<button onclick="showPrompt()">Enter Name</button>
+<p id="p1"></p>
+
+<br>
+
+<!-- Using HTML Textbox -->
+Enter a value:
+<input type="text" id="textbox">
+<button onclick="showFormInput()">Submit</button>
+<p id="p2"></p>
+
+</body>
+</html>
